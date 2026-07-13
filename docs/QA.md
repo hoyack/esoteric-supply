@@ -1,12 +1,12 @@
 # QA evidence
 
-Generated on 2026-07-12 against feature branch `feat/production-mvp`.
+Generated on 2026-07-13 against feature branch `feat/production-mvp`.
 
 ## Automated results
 
 - `npm run validate`: passed, 10 HTML routes.
-- `npm run test:static`: passed; 10 pages, nine catalog studies, SEO metadata, locked disclosures, Netlify form tags, and all local links validated.
-- `npm test`: passed; 10 routes at 1440×900 and 390×844, one H1 per route, mobile navigation behavior, form controls, and zero browser console/page errors.
+- `npm run test:static`: passed; 10 pages, nine catalog studies, SEO metadata, crawler-compatible 1200×630 PNG social card, locked disclosures, Netlify form tags, and all local links validated.
+- `npm test`: passed from a clean shell with a self-contained ephemeral static server; 10 routes at 1440×900 and 390×844, one H1 per route, mobile navigation behavior, form controls, and zero browser console/page errors.
 - `npm audit --audit-level=moderate`: 0 known vulnerabilities.
 - Lighthouse (local production-equivalent static server): Performance 100, Accessibility 100, Best Practices 100, SEO 100.
 
